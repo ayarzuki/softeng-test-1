@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+*.exe
+
+# Docker volumes
+pgdata/
+
+# OS
+.DS_Store
+Thumbs.db
